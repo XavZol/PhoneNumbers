@@ -1,0 +1,156 @@
+Número válido: True
+Número posible: True
+Posible razón: 0 ( IS_POSSIBLE )
+Es válido para región MX: True
+Es geográfico: True
+Es específico de operador: False
+Se puede portar en MX: True
+Código de país: 52
+Número nacional: 5513430390
+Número nacional significativo: 5513430390
+Región: MX
+Región para código 52: MX
+Código de país para MX: 52
+Formato E.164: +525513430390
+Formato internacional: +52 55 1343 0390
+Formato nacional: 55 1343 0390
+Formato RFC3966: tel:+52-55-1343-0390
+Formato de llamada desde US: 011 52 55 1343 0390
+Formato en el región original (MX): 55 1343 0390
+Formato de marcación móvil: +52 55 1343 0390
+Formato con código de operador: 55 1343 0390
+Operador (es): 
+Operador (en): 
+Ubicación (es): Ciudad de México, CDMX
+Ubicación (en): Mexico City, FD
+Zona horaria: America/Mexico_City
+Tipo de número: FIXED_LINE_OR_MOBILE
+Prefijo móvil del país: 
+Área geográfica (longitud): 2
+Código nacional de destino (longitud): 2
+
+Metadatos de región MX:
+  international_prefix: 0[09]
+  preferred_international_prefix: 00
+  national_prefix: None
+  national_prefix_for_parsing: None
+  national_prefix_transform_rule: None
+  preferred_extn_prefix: None
+  no_international_dialling: None
+  main_country_for_code: False
+  mobile_number_portable_region: True
+  same_mobile_and_fixed_line_pattern: False
+  formatos internacionales: [('(\\d{2})(\\d{4})(\\d{4})', '\\1 \\2 \\3'), ('(\\d{3})(\\d{3})(\\d{4})', '\\1 \\2 \\3')]
+  formatos nacionales: [('(\\d{5})', '\\1'), ('(\\d{2})(\\d{4})(\\d{4})', '\\1 \\2 \\3'), ('(\\d{3})(\\d{3})(\\d{4})', '\\1 \\2 \\3')]
+  primer formato nacional (pattern): (\d{5}) \1
+  tipos soportados en MX: ['FIXED_LINE', 'MOBILE', 'TOLL_FREE', 'PREMIUM_RATE', 'SHARED_COST', 'PERSONAL_NUMBER']
+  prefijo NDD MX: None
+  es tipo geográfico (según tipo y país): True
+  posible como MOBILE: True
+  razón posible para MOBILE: 0 ( IS_POSSIBLE )
+  posible como FIXED_LINE: True
+  razón posible para FIXED_LINE: 0 ( IS_POSSIBLE )
+Ejemplo móvil MX (E.164): +522221234567
+Ejemplo móvil MX (internacional): +52 222 123 4567
+Coincide con versión equivalente del mismo número: 4 ( EXACT_MATCH )
+
+--- OSINT ÉTICO LOCAL ---
+{
+  "valid": true,
+  "possible": true,
+  "possible_reason": {
+    "code": 0,
+    "name": "IS_POSSIBLE"
+  },
+  "region": "MX",
+  "country_code": 52,
+  "national_number": 5513430390,
+  "national_significant_number": "5513430390",
+  "line_type": "FIXED_LINE_OR_MOBILE",
+  "carrier": {
+    "es": "",
+    "en": ""
+  },
+  "location": {
+    "es": "Ciudad de México, CDMX",
+    "en": "Mexico City, FD"
+  },
+  "timezones": [
+    "America/Mexico_City"
+  ],
+  "carrier_specific": false,
+  "mobile_portable_in_region": true,
+  "possible_as_mobile": true,
+  "possible_as_fixed_line": true,
+  "possible_mobile_reason": {
+    "code": 0,
+    "name": "IS_POSSIBLE"
+  },
+  "possible_fixed_reason": {
+    "code": 0,
+    "name": "IS_POSSIBLE"
+  },
+  "short_number": {
+    "is_possible": false,
+    "is_valid": false,
+    "is_possible_for_region": false,
+    "is_valid_for_region": false
+  },
+  "formats": {
+    "e164": "+525513430390",
+    "international": "+52 55 1343 0390",
+    "national": "55 1343 0390",
+    "rfc3966": "tel:+52-55-1343-0390",
+    "out_of_country_from_US": "011 52 55 1343 0390",
+    "original_MX": "55 1343 0390",
+    "mobile_dialing_MX": "+52 55 1343 0390",
+    "carrier_code_55": "55 1343 0390"
+  },
+  "metadata": {
+    "international_prefix": "0[09]",
+    "preferred_international_prefix": "00",
+    "national_prefix": null,
+    "national_prefix_for_parsing": null,
+    "national_prefix_transform_rule": null,
+    "preferred_extn_prefix": null,
+    "no_international_dialling": null,
+    "main_country_for_code": false,
+    "mobile_number_portable_region": true,
+    "same_mobile_and_fixed_line_pattern": false,
+    "international_formats": [
+      [
+        "(\\d{2})(\\d{4})(\\d{4})",
+        "\\1 \\2 \\3"
+      ],
+      [
+        "(\\d{3})(\\d{3})(\\d{4})",
+        "\\1 \\2 \\3"
+      ]
+    ],
+    "national_formats": [
+      [
+        "(\\d{5})",
+        "\\1"
+      ],
+      [
+        "(\\d{2})(\\d{4})(\\d{4})",
+        "\\1 \\2 \\3"
+      ],
+      [
+        "(\\d{3})(\\d{3})(\\d{4})",
+        "\\1 \\2 \\3"
+      ]
+    ],
+    "supported_types": [
+      "FIXED_LINE",
+      "MOBILE",
+      "TOLL_FREE",
+      "PREMIUM_RATE",
+      "SHARED_COST",
+      "PERSONAL_NUMBER"
+    ],
+    "ndd_prefix": null
+  }
+}
+
+No se consultó ninguna API externa. Proporciona api_key para añadir más OSINT.
